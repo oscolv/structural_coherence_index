@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+resultados_ICG.csv
+angulos_por_eje.png
+ICG_corr_vs_sigma2.png
